@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>bobkOS</h1>
+  <h1>🐗bobkOS🐗</h1>
   <h3>Run what you want. Bork the rest.</h3>
 
   [![Status: Pre-Alpha](https://img.shields.io/badge/Status-Pre--Alpha-red)](https://github.com/yourname/bobkos)
